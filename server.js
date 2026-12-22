@@ -7,9 +7,7 @@ const app = express();
 
 app.use(express.json());
 
-
-
-app.get("/student", studentRoutes);
+app.use("/student", studentRoutes);
 
 app.get("/", (req, res) => {
   res.json("Hello from server");

@@ -2,19 +2,19 @@ import mongoose from "mongoose";
 
 const studentSchema = new mongoose.Schema({
   name: {
-    type: string,
+    type: String,
     require: true,
     trim: true,
   },
 
   lastname: {
-    type: string,
+    type: String,
     require: true,
     trim: true,
   },
 
   email: {
-    type: string,
+    type: String,
     require: true,
     unique: true,
   },
